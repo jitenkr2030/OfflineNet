@@ -1,0 +1,54 @@
+export const config = {
+  // Mesh Networking
+  MESH_DISCOVERY_INTERVAL: 5000,
+  MESH_MESSAGE_TIMEOUT: 30000,
+  MESH_MAX_HOPS: 10,
+  MESH_BATTERY_THRESHOLD: 20,
+  
+  // Messaging
+  MAX_MESSAGE_SIZE: 1024 * 1024, // 1MB
+  MAX_FILE_SIZE: 10 * 1024 * 1024, // 10MB
+  MESSAGE_QUEUE_LIMIT: 1000,
+  CLEANUP_OLD_MESSAGES_DAYS: 30,
+  
+  // Encryption
+  ENCRYPTION_ALGORITHM: 'AES-256-GCM',
+  KEY_ROTATION_INTERVAL: 24 * 60 * 60 * 1000, // 24 hours
+  SESSION_TIMEOUT: 7 * 24 * 60 * 60 * 1000, // 7 days
+  
+  // Emergency Features
+  EMERGENCY_RELAY_LIMIT: 10,
+  EMERGENCY_BROADCAST_RANGE: 1000, // meters
+  SOS_AUTO_DISMISS_TIME: 30000, // 30 seconds
+  
+  // File Sharing
+  MAX_CHUNK_SIZE: 1024, // 1KB chunks
+  MAX_PARALLEL_TRANSFERS: 5,
+  TRANSFER_TIMEOUT: 60000, // 1 minute
+  
+  // Background Processing
+  BACKGROUND_SYNC_INTERVAL: 30000, // 30 seconds
+  LOCATION_UPDATE_INTERVAL: 10000, // 10 seconds
+  BATTERY_OPTIMIZATION_THRESHOLD: 15, // %
+  
+  // Network Detection
+  CONNECTION_CHECK_INTERVAL: 5000,
+  CONNECTION_TIMEOUT: 10000,
+  
+  // UI
+  MAX_MESSAGES_PER_CONVERSATION: 100,
+  TYPING_INDICATOR_TIMEOUT: 3000,
+  
+  // Development
+  DEBUG_MODE: __DEV__,
+  LOG_LEVEL: __DEV__ ? 'debug' : 'warn',
+  
+  // Database
+  DB_BACKUP_FREQUENCY: 24 * 60 * 60 * 1000, // 24 hours
+  DB_CLEANUP_INTERVAL: 7 * 24 * 60 * 60 * 1000, // 7 days
+  
+  // Performance
+  MAX_CONCURRENT_CONNECTIONS: 10,
+  MEMORY_PRESSURE_THRESHOLD: 80, // %
+  CPU_USAGE_THRESHOLD: 70, // %
+};
